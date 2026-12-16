@@ -63,6 +63,66 @@ COMMON = {
 # Services in order of business priority. `key` matches the quote form value.
 SERVICES = [
     {
+        'key': 'restaurant', 'form': 'commercial', 'slug': 'restaurant-bar-hotel-cleaning',
+        'img': 'diner-stools-floor-shine-massachusetts.jpg', 'w': 900, 'h': 1200,
+        'img2': 'diner-floor-strip-wax-high-gloss-lowell-ma.jpg', 'w2': 900, 'h2': 1200,
+        'serviceType': 'Restaurant, bar and hotel cleaning',
+        'videos': [
+            {'src': 'diner-floor-strip-wax-video.mp4', 'poster': 'video-poster-diner-floor-strip-wax.jpg',
+             'name': 'Retro diner floor strip and wax by SGML Clean Solutions',
+             'desc': 'Checkered VCT floor in a retro 50s diner stripped, waxed and brought back to a high gloss after closing'},
+            {'src': 'pub-floor-strip-wax-video.mp4', 'poster': 'video-poster-pub-floor-strip-wax.jpg',
+             'name': 'Sports pub floor strip and wax by SGML Clean Solutions',
+             'desc': 'Sports pub floor stripped and refinished after hours by SGML Clean Solutions'},
+        ],
+        'en': {
+            'name': 'Restaurant, Bar & Hotel Cleaning',
+            'metaTitle': 'Restaurant, Bar & Hotel Cleaning in Lowell, MA & Southern NH | SGML Clean Solutions',
+            'metaDesc': 'After-hours restaurant, bar, nightclub and hotel cleaning near you in Lowell, Chelmsford, Andover, Methuen, Nashua and nearby towns. Kitchens, dining rooms, restrooms and floor strip & wax. Free quote.',
+            'eyebrow': 'Restaurants · Bars · Hotels · Lowell, MA',
+            'h1': 'Restaurant, bar and hotel cleaning done after closing — ready before you open',
+            'intro': 'Looking for restaurant or bar cleaning near you? We clean kitchens, dining rooms, bars, nightclubs and hotels within 25 miles of Lowell, MA and southern New Hampshire — overnight, so you never lose a service.',
+            'p1': 'Grease, spills and heavy foot traffic wear a hospitality space down fast. Our crew comes in after your last guest leaves and takes care of the front and back of the house: degreasing kitchen floors, sanitizing restrooms and high-touch surfaces, cleaning bar tops and seating, and taking out the trash.',
+            'p2': 'Floor care is our specialty. We strip, wax and burnish dining room, bar and lobby floors back to a high-gloss shine. Watch the real results from a 50s-style diner and a sports pub below.',
+            'inc': ['Kitchen floor degreasing and scrubbing',
+                    'Dining room, bar and seating cleaning',
+                    'Restroom cleaning, sanitizing and restocking',
+                    'Floor stripping, waxing and burnishing',
+                    'Hotel lobbies, hallways and common areas',
+                    'Overnight and early-morning schedules'],
+            'ideal': ['Restaurants and diners', 'Bars, pubs and nightclubs', 'Hotels and motels', 'Cafés and bakeries', 'Banquet halls and event venues'],
+            'videoTitle': 'Real restaurant and bar floors we brought back',
+            'videoCaps': ['Retro 50s diner — strip & wax after closing', 'Sports pub — floor stripped and refinished overnight'],
+            'faq': [('Is SGML a restaurant cleaning company near me?', 'If your restaurant, bar or hotel is within about 25 miles of Lowell, MA — including Chelmsford, Dracut, Tewksbury, Billerica, Andover, Methuen, Lawrence, and Nashua, Hudson and Salem in New Hampshire — yes. Text us at (954) 245-1566 and we will schedule a free walkthrough.'),
+                    ('Can you clean after we close?', 'Yes. Most restaurants, bars and nightclubs book us overnight or early in the morning, so the work never interrupts service and everything is ready when you open.'),
+                    ('How often should a restaurant floor be stripped and waxed?', 'Busy dining rooms and bars usually need a full strip and wax every 3–6 months, with burnishing or a scrub & recoat in between to keep the shine and make daily mopping easier.'),
+                    ('Do you clean hotels?', 'Yes. We clean hotel lobbies, hallways, breakfast areas, restrooms and common areas, and we strip, wax and burnish hard floors on a schedule that works around your guests.')],
+        },
+        'es': {
+            'name': 'Limpieza de restaurantes, bares y hoteles',
+            'metaTitle': 'Limpieza de restaurantes, bares y hoteles en Lowell, MA y sur de NH | SGML Clean Solutions',
+            'metaDesc': 'Limpieza de restaurantes, bares, discotecas y hoteles cerca de ti, después del cierre, en Lowell, Chelmsford, Andover, Methuen, Nashua y alrededores. Cocinas, comedores, baños y decapado y encerado de pisos. Cotización gratis.',
+            'eyebrow': 'Restaurantes · Bares · Hoteles · Lowell, MA',
+            'h1': 'Limpieza de restaurantes, bares y hoteles después del cierre, lista antes de que abras',
+            'intro': '¿Buscas limpieza de restaurantes o bares cerca de ti? Limpiamos cocinas, comedores, bares, discotecas y hoteles a 25 millas de Lowell, MA y el sur de New Hampshire, de noche, para que nunca pierdas un servicio.',
+            'p1': 'La grasa, los derrames y el tráfico constante desgastan rápido un negocio de hostelería. Nuestro equipo llega cuando se va tu último cliente y se encarga del salón y la cocina: desengrasa los pisos de cocina, desinfecta baños y superficies de alto contacto, limpia barras y asientos y saca la basura.',
+            'p2': 'El cuidado de pisos es nuestra especialidad. Decapamos, enceramos y abrillantamos pisos de comedores, bares y recepciones hasta dejarlos con brillo de espejo. Mira abajo los resultados reales en un diner estilo años 50 y un pub deportivo.',
+            'inc': ['Desengrase y fregado de pisos de cocina',
+                    'Limpieza de comedor, barra y asientos',
+                    'Limpieza, desinfección y reposición de baños',
+                    'Decapado, encerado y abrillantado de pisos',
+                    'Recepciones, pasillos y áreas comunes de hoteles',
+                    'Horarios nocturnos y de madrugada'],
+            'ideal': ['Restaurantes y diners', 'Bares, pubs y discotecas', 'Hoteles y moteles', 'Cafeterías y panaderías', 'Salones de eventos y banquetes'],
+            'videoTitle': 'Pisos reales de restaurantes y bares que recuperamos',
+            'videoCaps': ['Diner estilo años 50: decapado y encerado después del cierre', 'Pub deportivo: piso decapado y renovado durante la noche'],
+            'faq': [('¿SGML es una empresa de limpieza de restaurantes cerca de mí?', 'Si tu restaurante, bar u hotel está a unas 25 millas de Lowell, MA (incluidos Chelmsford, Dracut, Tewksbury, Billerica, Andover, Methuen, Lawrence, y Nashua, Hudson y Salem en New Hampshire), sí. Escríbenos al (954) 245-1566 y agendamos una visita gratis.'),
+                    ('¿Pueden limpiar después del cierre?', 'Sí. La mayoría de restaurantes, bares y discotecas nos agenda de noche o de madrugada, así el trabajo nunca interrumpe el servicio y todo está listo cuando abres.'),
+                    ('¿Cada cuánto se debe decapar y encerar el piso de un restaurante?', 'Los comedores y bares concurridos suelen necesitar decapado y encerado completo cada 3 a 6 meses, con abrillantado o fregado con recapa entre visitas para mantener el brillo y facilitar el trapeado diario.'),
+                    ('¿Limpian hoteles?', 'Sí. Limpiamos recepciones, pasillos, áreas de desayuno, baños y áreas comunes de hoteles, y decapamos, enceramos y abrillantamos pisos duros en un horario que no moleste a tus huéspedes.')],
+        },
+    },
+    {
         'key': 'office', 'slug': 'office-cleaning',
         'img': 'office-cleaning-massachusetts.jpg', 'w': 900, 'h': 600,
         'img2': 'conference-room-floor-waxed-burnished-massachusetts.jpg', 'w2': 900, 'h2': 1200,
@@ -449,6 +509,9 @@ def translations():
             entry['inc'] = {str(i + 1): v for i, v in enumerate(d['inc'])}
             entry['ideal'] = {str(i + 1): v for i, v in enumerate(d['ideal'])}
             entry['faq'] = {str(i + 1): {'q': q, 'a': a} for i, (q, a) in enumerate(d['faq'])}
+            if d.get('videoTitle'):
+                entry['videoTitle'] = d['videoTitle']
+                entry['vcap'] = {str(i + 1): v for i, v in enumerate(d['videoCaps'])}
             sp[s['key']] = entry
         out[lang] = {'sp': sp}
     return out
@@ -490,6 +553,10 @@ def schema(s):
                             'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in d['faq']],
         },
     ]
+    for v in s.get('videos', []):
+        graph.append({'@type': 'VideoObject', 'name': v['name'], 'description': v['desc'],
+                      'thumbnailUrl': f'{SITE}/assets/{v["poster"]}', 'contentUrl': f'{SITE}/assets/{v["src"]}',
+                      'uploadDate': '2026-12-16', 'publisher': {'@id': f'{SITE}/#business'}})
     return json.dumps({'@context': 'https://schema.org', '@graph': graph}, indent=2, ensure_ascii=False)
 
 
@@ -516,6 +583,17 @@ def page(s):
                  f'                    <img src="../../assets/{s["img2"]}" alt="{esc(d["name"])} — SGML Clean Solutions, Lowell, MA" data-i18n-alt="{p}.name" '
                  f'width="{s["w2"]}" height="{s["h2"]}" loading="lazy" decoding="async">\n'
                  f'                </div>\n')
+    videos = ''
+    if s.get('videos'):
+        items = '\n'.join(
+            f'                    <figure class="svc-video"><video controls playsinline preload="none" poster="../../assets/{v["poster"]}" width="720" height="1280">'
+            f'<source src="../../assets/{v["src"]}" type="video/mp4"></video>'
+            f'<figcaption data-i18n="{p}.vcap.{i + 1}">{esc(d["videoCaps"][i])}</figcaption></figure>'
+            for i, v in enumerate(s['videos']))
+        videos = (f'        <section class="svc-videos">\n            <div class="container">\n'
+                  f'                <h2 data-i18n="{p}.videoTitle">{esc(d["videoTitle"])}</h2>\n'
+                  f'                <div class="svc-video-grid">\n{items}\n                </div>\n'
+                  f'            </div>\n        </section>\n\n')
     grid = 'container svc-grid' if media else 'container svc-grid svc-grid-single'
 
     return f'''<!DOCTYPE html>
@@ -562,13 +640,14 @@ def page(s):
     <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon_32x32.png">
     <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
     <link rel="manifest" href="../../site.webmanifest">
-    <link rel="stylesheet" href="../../styles.css?v=20261025">
-    <script src="../../analytics.js?v=20261025" defer></script>
-    <script src="../../config.js?v=20261025" defer></script>
-    <script src="../../translations.js?v=20261025" defer></script>
-    <script src="../services-i18n.js?v=20261025" defer></script>
-    <script src="../../i18n.js?v=20261025" defer></script>
-    <script src="../../menu.js?v=20261025" defer></script>
+    <link rel="stylesheet" href="../../styles.css?v=20261216">
+    <script src="../../analytics.js?v=20261216" defer></script>
+    <script src="../../config.js?v=20261216" defer></script>
+    <script src="../../translations.js?v=20261216" defer></script>
+    <script src="../services-i18n.js?v=20261216" defer></script>
+    <script src="../../i18n.js?v=20261216" defer></script>
+    <script src="../../menu.js?v=20261216" defer></script>
+    <script src="../../holiday.js?v=20261216" defer></script>
 </head>
 <body class="dark-theme service-page">
     <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
@@ -631,7 +710,7 @@ def page(s):
             </div>
         </section>
 
-        <section class="svc-ideal">
+{videos}        <section class="svc-ideal">
             <div class="container">
                 <h2 data-i18n="sp.c.ideal">{esc(c['ideal'])}</h2>
                 <ul class="svc-chips">

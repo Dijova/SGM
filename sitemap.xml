@@ -8,7 +8,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://sgmlcleansolutions.com/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://sgmlcleansolutions.com/?lang=es"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sgmlcleansolutions.com/"/>
-        <lastmod>2026-10-19</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -17,7 +17,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://sgmlcleansolutions.com/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://sgmlcleansolutions.com/?lang=es"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sgmlcleansolutions.com/"/>
-        <lastmod>2026-10-19</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -26,7 +26,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://sgmlcleansolutions.com/gallery/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://sgmlcleansolutions.com/gallery/?lang=es"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sgmlcleansolutions.com/gallery/"/>
-        <lastmod>2026-10-19</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
@@ -89,7 +89,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://sgmlcleansolutions.com/gallery/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://sgmlcleansolutions.com/gallery/?lang=es"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://sgmlcleansolutions.com/gallery/"/>
-        <lastmod>2026-10-19</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
@@ -145,6 +145,56 @@
             <video:description>Walkthrough of a high-gloss commercial floor after burnishing by SGML Clean Solutions.</video:description>
             <video:content_loc>https://sgmlcleansolutions.com/assets/glossy-floor-walkthrough-video.mp4</video:content_loc>
             <video:publication_date>2026-10-19</video:publication_date>
+        </video:video>
+    </url>
+    <url>
+        <loc>https://sgmlcleansolutions.com/services/restaurant-bar-hotel-cleaning/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sgmlcleansolutions.com/services/restaurant-bar-hotel-cleaning/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sgmlcleansolutions.com/services/restaurant-bar-hotel-cleaning/?lang=es"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sgmlcleansolutions.com/services/restaurant-bar-hotel-cleaning/"/>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+        <image:image><image:loc>https://sgmlcleansolutions.com/assets/diner-stools-floor-shine-massachusetts.jpg</image:loc></image:image>
+        <image:image><image:loc>https://sgmlcleansolutions.com/assets/diner-floor-strip-wax-high-gloss-lowell-ma.jpg</image:loc></image:image>
+        <video:video>
+            <video:thumbnail_loc>https://sgmlcleansolutions.com/assets/video-poster-diner-floor-strip-wax.jpg</video:thumbnail_loc>
+            <video:title>Retro diner floor strip and wax</video:title>
+            <video:description>Checkered VCT floor in a retro 50s diner stripped, waxed and brought back to a high gloss after closing by SGML Clean Solutions.</video:description>
+            <video:content_loc>https://sgmlcleansolutions.com/assets/diner-floor-strip-wax-video.mp4</video:content_loc>
+            <video:publication_date>2026-12-16</video:publication_date>
+        </video:video>
+        <video:video>
+            <video:thumbnail_loc>https://sgmlcleansolutions.com/assets/video-poster-pub-floor-strip-wax.jpg</video:thumbnail_loc>
+            <video:title>Sports pub floor strip and wax</video:title>
+            <video:description>Sports pub floor stripped and refinished after hours by SGML Clean Solutions.</video:description>
+            <video:content_loc>https://sgmlcleansolutions.com/assets/pub-floor-strip-wax-video.mp4</video:content_loc>
+            <video:publication_date>2026-12-16</video:publication_date>
+        </video:video>
+    </url>
+    <url>
+        <loc>https://sgmlcleansolutions.com/services/restaurant-bar-hotel-cleaning/?lang=es</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://sgmlcleansolutions.com/services/restaurant-bar-hotel-cleaning/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://sgmlcleansolutions.com/services/restaurant-bar-hotel-cleaning/?lang=es"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://sgmlcleansolutions.com/services/restaurant-bar-hotel-cleaning/"/>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <image:image><image:loc>https://sgmlcleansolutions.com/assets/diner-stools-floor-shine-massachusetts.jpg</image:loc></image:image>
+        <image:image><image:loc>https://sgmlcleansolutions.com/assets/diner-floor-strip-wax-high-gloss-lowell-ma.jpg</image:loc></image:image>
+        <video:video>
+            <video:thumbnail_loc>https://sgmlcleansolutions.com/assets/video-poster-diner-floor-strip-wax.jpg</video:thumbnail_loc>
+            <video:title>Retro diner floor strip and wax</video:title>
+            <video:description>Checkered VCT floor in a retro 50s diner stripped, waxed and brought back to a high gloss after closing by SGML Clean Solutions.</video:description>
+            <video:content_loc>https://sgmlcleansolutions.com/assets/diner-floor-strip-wax-video.mp4</video:content_loc>
+            <video:publication_date>2026-12-16</video:publication_date>
+        </video:video>
+        <video:video>
+            <video:thumbnail_loc>https://sgmlcleansolutions.com/assets/video-poster-pub-floor-strip-wax.jpg</video:thumbnail_loc>
+            <video:title>Sports pub floor strip and wax</video:title>
+            <video:description>Sports pub floor stripped and refinished after hours by SGML Clean Solutions.</video:description>
+            <video:content_loc>https://sgmlcleansolutions.com/assets/pub-floor-strip-wax-video.mp4</video:content_loc>
+            <video:publication_date>2026-12-16</video:publication_date>
         </video:video>
     </url>
     <url>

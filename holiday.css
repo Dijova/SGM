@@ -1,0 +1,21 @@
+/* Holiday theme (temporary). Turned on by holiday.js between the dates set there. Delete this file and holiday.js to remove. */
+.brand-logo-wrap { position: relative; display: inline-flex; }
+.santa-hat { position: absolute; width: 40px; height: auto; left: 22px; top: -17px; transform: rotate(14deg); pointer-events: none; z-index: 2; }
+@media (max-width: 768px) { .santa-hat { width: 34px; left: 18px; top: -14px; } }
+
+.holiday-snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 999; }
+
+.holiday-lights { position: absolute; left: 0; right: 0; bottom: -14px; height: 24px; pointer-events: none; overflow: hidden; }
+.holiday-lights svg { display: block; width: 100%; height: 24px; }
+.holiday-lights .bulb { animation: twinkle 2.4s ease-in-out infinite; }
+.holiday-lights .bulb:nth-child(3n) { animation-delay: .8s; }
+.holiday-lights .bulb:nth-child(3n+1) { animation-delay: 1.6s; }
+@keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+
+.holiday-banner { background: #b3202a; color: #fff; text-align: center; font-size: .9rem; font-weight: 600; padding: 8px 44px 8px 16px; position: relative; }
+.holiday-banner a { color: #fff; text-decoration: underline; text-underline-offset: 3px; margin-left: 6px; white-space: nowrap; }
+.holiday-banner button { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); background: none; border: 0; color: #fff; font-size: 1.3rem; line-height: 1; cursor: pointer; padding: 4px 8px; }
+
+@media (prefers-reduced-motion: reduce) {
+    .holiday-lights .bulb { animation: none; }
+}

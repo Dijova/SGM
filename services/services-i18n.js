@@ -25,6 +25,54 @@
                 "bandText": "Tell us what you need and get a free, no-obligation quote within 24 hours.",
                 "gallery": "See our real work in the gallery"
             },
+            "restaurant": {
+                "name": "Restaurant, Bar & Hotel Cleaning",
+                "metaTitle": "Restaurant, Bar & Hotel Cleaning in Lowell, MA & Southern NH | SGML Clean Solutions",
+                "metaDesc": "After-hours restaurant, bar, nightclub and hotel cleaning near you in Lowell, Chelmsford, Andover, Methuen, Nashua and nearby towns. Kitchens, dining rooms, restrooms and floor strip & wax. Free quote.",
+                "eyebrow": "Restaurants · Bars · Hotels · Lowell, MA",
+                "h1": "Restaurant, bar and hotel cleaning done after closing — ready before you open",
+                "intro": "Looking for restaurant or bar cleaning near you? We clean kitchens, dining rooms, bars, nightclubs and hotels within 25 miles of Lowell, MA and southern New Hampshire — overnight, so you never lose a service.",
+                "p1": "Grease, spills and heavy foot traffic wear a hospitality space down fast. Our crew comes in after your last guest leaves and takes care of the front and back of the house: degreasing kitchen floors, sanitizing restrooms and high-touch surfaces, cleaning bar tops and seating, and taking out the trash.",
+                "p2": "Floor care is our specialty. We strip, wax and burnish dining room, bar and lobby floors back to a high-gloss shine. Watch the real results from a 50s-style diner and a sports pub below.",
+                "inc": {
+                    "1": "Kitchen floor degreasing and scrubbing",
+                    "2": "Dining room, bar and seating cleaning",
+                    "3": "Restroom cleaning, sanitizing and restocking",
+                    "4": "Floor stripping, waxing and burnishing",
+                    "5": "Hotel lobbies, hallways and common areas",
+                    "6": "Overnight and early-morning schedules"
+                },
+                "ideal": {
+                    "1": "Restaurants and diners",
+                    "2": "Bars, pubs and nightclubs",
+                    "3": "Hotels and motels",
+                    "4": "Cafés and bakeries",
+                    "5": "Banquet halls and event venues"
+                },
+                "faq": {
+                    "1": {
+                        "q": "Is SGML a restaurant cleaning company near me?",
+                        "a": "If your restaurant, bar or hotel is within about 25 miles of Lowell, MA — including Chelmsford, Dracut, Tewksbury, Billerica, Andover, Methuen, Lawrence, and Nashua, Hudson and Salem in New Hampshire — yes. Text us at (954) 245-1566 and we will schedule a free walkthrough."
+                    },
+                    "2": {
+                        "q": "Can you clean after we close?",
+                        "a": "Yes. Most restaurants, bars and nightclubs book us overnight or early in the morning, so the work never interrupts service and everything is ready when you open."
+                    },
+                    "3": {
+                        "q": "How often should a restaurant floor be stripped and waxed?",
+                        "a": "Busy dining rooms and bars usually need a full strip and wax every 3–6 months, with burnishing or a scrub & recoat in between to keep the shine and make daily mopping easier."
+                    },
+                    "4": {
+                        "q": "Do you clean hotels?",
+                        "a": "Yes. We clean hotel lobbies, hallways, breakfast areas, restrooms and common areas, and we strip, wax and burnish hard floors on a schedule that works around your guests."
+                    }
+                },
+                "videoTitle": "Real restaurant and bar floors we brought back",
+                "vcap": {
+                    "1": "Retro 50s diner — strip & wax after closing",
+                    "2": "Sports pub — floor stripped and refinished overnight"
+                }
+            },
             "office": {
                 "name": "Office Cleaning",
                 "metaTitle": "Office Cleaning in Lowell, MA & Southern NH | SGML Clean Solutions",
@@ -361,6 +409,54 @@
                 "bandTitle": "¿Listo para un espacio más limpio?",
                 "bandText": "Cuéntanos qué necesitas y recibe una cotización gratis y sin compromiso en menos de 24 horas.",
                 "gallery": "Mira nuestros trabajos reales en la galería"
+            },
+            "restaurant": {
+                "name": "Limpieza de restaurantes, bares y hoteles",
+                "metaTitle": "Limpieza de restaurantes, bares y hoteles en Lowell, MA y sur de NH | SGML Clean Solutions",
+                "metaDesc": "Limpieza de restaurantes, bares, discotecas y hoteles cerca de ti, después del cierre, en Lowell, Chelmsford, Andover, Methuen, Nashua y alrededores. Cocinas, comedores, baños y decapado y encerado de pisos. Cotización gratis.",
+                "eyebrow": "Restaurantes · Bares · Hoteles · Lowell, MA",
+                "h1": "Limpieza de restaurantes, bares y hoteles después del cierre, lista antes de que abras",
+                "intro": "¿Buscas limpieza de restaurantes o bares cerca de ti? Limpiamos cocinas, comedores, bares, discotecas y hoteles a 25 millas de Lowell, MA y el sur de New Hampshire, de noche, para que nunca pierdas un servicio.",
+                "p1": "La grasa, los derrames y el tráfico constante desgastan rápido un negocio de hostelería. Nuestro equipo llega cuando se va tu último cliente y se encarga del salón y la cocina: desengrasa los pisos de cocina, desinfecta baños y superficies de alto contacto, limpia barras y asientos y saca la basura.",
+                "p2": "El cuidado de pisos es nuestra especialidad. Decapamos, enceramos y abrillantamos pisos de comedores, bares y recepciones hasta dejarlos con brillo de espejo. Mira abajo los resultados reales en un diner estilo años 50 y un pub deportivo.",
+                "inc": {
+                    "1": "Desengrase y fregado de pisos de cocina",
+                    "2": "Limpieza de comedor, barra y asientos",
+                    "3": "Limpieza, desinfección y reposición de baños",
+                    "4": "Decapado, encerado y abrillantado de pisos",
+                    "5": "Recepciones, pasillos y áreas comunes de hoteles",
+                    "6": "Horarios nocturnos y de madrugada"
+                },
+                "ideal": {
+                    "1": "Restaurantes y diners",
+                    "2": "Bares, pubs y discotecas",
+                    "3": "Hoteles y moteles",
+                    "4": "Cafeterías y panaderías",
+                    "5": "Salones de eventos y banquetes"
+                },
+                "faq": {
+                    "1": {
+                        "q": "¿SGML es una empresa de limpieza de restaurantes cerca de mí?",
+                        "a": "Si tu restaurante, bar u hotel está a unas 25 millas de Lowell, MA (incluidos Chelmsford, Dracut, Tewksbury, Billerica, Andover, Methuen, Lawrence, y Nashua, Hudson y Salem en New Hampshire), sí. Escríbenos al (954) 245-1566 y agendamos una visita gratis."
+                    },
+                    "2": {
+                        "q": "¿Pueden limpiar después del cierre?",
+                        "a": "Sí. La mayoría de restaurantes, bares y discotecas nos agenda de noche o de madrugada, así el trabajo nunca interrumpe el servicio y todo está listo cuando abres."
+                    },
+                    "3": {
+                        "q": "¿Cada cuánto se debe decapar y encerar el piso de un restaurante?",
+                        "a": "Los comedores y bares concurridos suelen necesitar decapado y encerado completo cada 3 a 6 meses, con abrillantado o fregado con recapa entre visitas para mantener el brillo y facilitar el trapeado diario."
+                    },
+                    "4": {
+                        "q": "¿Limpian hoteles?",
+                        "a": "Sí. Limpiamos recepciones, pasillos, áreas de desayuno, baños y áreas comunes de hoteles, y decapamos, enceramos y abrillantamos pisos duros en un horario que no moleste a tus huéspedes."
+                    }
+                },
+                "videoTitle": "Pisos reales de restaurantes y bares que recuperamos",
+                "vcap": {
+                    "1": "Diner estilo años 50: decapado y encerado después del cierre",
+                    "2": "Pub deportivo: piso decapado y renovado durante la noche"
+                }
             },
             "office": {
                 "name": "Limpieza de oficinas",

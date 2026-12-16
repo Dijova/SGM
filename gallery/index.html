@@ -87,6 +87,28 @@
       "associatedMedia": [
         {
           "@type": "VideoObject",
+          "name": "Retro diner floor strip and wax by SGML Clean Solutions",
+          "description": "Checkered VCT floor in a retro 50s diner stripped, waxed and brought back to a high gloss after closing",
+          "thumbnailUrl": "https://sgmlcleansolutions.com/assets/video-poster-diner-floor-strip-wax.jpg",
+          "contentUrl": "https://sgmlcleansolutions.com/assets/diner-floor-strip-wax-video.mp4",
+          "uploadDate": "2026-12-16",
+          "publisher": {
+            "@id": "https://sgmlcleansolutions.com/#business"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Sports pub floor strip and wax by SGML Clean Solutions",
+          "description": "Sports pub floor stripped and refinished after hours by SGML Clean Solutions",
+          "thumbnailUrl": "https://sgmlcleansolutions.com/assets/video-poster-pub-floor-strip-wax.jpg",
+          "contentUrl": "https://sgmlcleansolutions.com/assets/pub-floor-strip-wax-video.mp4",
+          "uploadDate": "2026-12-16",
+          "publisher": {
+            "@id": "https://sgmlcleansolutions.com/#business"
+          }
+        },
+        {
+          "@type": "VideoObject",
           "name": "Floor stripping, waxing and burnishing by SGML Clean Solutions",
           "description": "Step-by-step video of a commercial floor being stripped, waxed and burnished in Massachusetts",
           "thumbnailUrl": "https://sgmlcleansolutions.com/assets/video-poster-floor-strip-wax.jpg",
@@ -252,13 +274,14 @@
     <link rel="icon" href="../assets/favicon.ico" sizes="any">
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
     <link rel="manifest" href="../site.webmanifest">
-    <link rel="stylesheet" href="../styles.css?v=20261025">
-    <script src="../analytics.js?v=20261025" defer></script>
-    <script src="../config.js?v=20261025" defer></script>
-    <script src="../translations.js?v=20261025" defer></script>
-    <script src="../i18n.js?v=20261025" defer></script>
-    <script src="../menu.js?v=20261025" defer></script>
-    <script src="gallery.js?v=20261025" defer></script>
+    <link rel="stylesheet" href="../styles.css?v=20261216">
+    <script src="../analytics.js?v=20261216" defer></script>
+    <script src="../config.js?v=20261216" defer></script>
+    <script src="../translations.js?v=20261216" defer></script>
+    <script src="../i18n.js?v=20261216" defer></script>
+    <script src="../menu.js?v=20261216" defer></script>
+    <script src="gallery.js?v=20261216" defer></script>
+    <script src="../holiday.js?v=20261216" defer></script>
 </head>
 <body class="dark-theme gallery-page">
     <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
@@ -325,6 +348,28 @@
                         </div>
                         <figcaption data-i18n="g.ba.c2">Office carpet · Deep cleaning</figcaption>
                     </figure>
+                    <figure class="ba">
+                        <div class="ba-frame">
+                            <img src="../assets/slider-clinic-floor-after.jpg" alt="Clinic exam room floor after stripping and waxing" data-i18n-alt="g.ba.a1" width="900" height="1200" loading="lazy" decoding="async">
+                            <div class="ba-before"><img src="../assets/slider-clinic-floor-before.jpg" alt="Clinic exam room floor before stripping and waxing" data-i18n-alt="g.ba.b1" width="900" height="1200" loading="lazy" decoding="async"></div>
+                            <span class="ba-tag ba-tag-before" data-i18n="g.ba.before">Before</span>
+                            <span class="ba-tag ba-tag-after" data-i18n="g.ba.after">After</span>
+                            <span class="ba-handle" aria-hidden="true"></span>
+                            <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="Compare before and after" data-i18n-aria-label="g.ba.range">
+                        </div>
+                        <figcaption data-i18n="g.ba.c1">Medical clinic · Strip &amp; wax</figcaption>
+                    </figure>
+                    <figure class="ba">
+                        <div class="ba-frame">
+                            <img src="../assets/slider-diner-floor-after.jpg" alt="Retro diner checkered floor after stripping and waxing" data-i18n-alt="g.ba.a3" width="900" height="1200" loading="lazy" decoding="async">
+                            <div class="ba-before"><img src="../assets/slider-diner-floor-before.jpg" alt="Retro diner checkered floor before stripping and waxing" data-i18n-alt="g.ba.b3" width="900" height="1200" loading="lazy" decoding="async"></div>
+                            <span class="ba-tag ba-tag-before" data-i18n="g.ba.before">Before</span>
+                            <span class="ba-tag ba-tag-after" data-i18n="g.ba.after">After</span>
+                            <span class="ba-handle" aria-hidden="true"></span>
+                            <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="Compare before and after" data-i18n-aria-label="g.ba.range">
+                        </div>
+                        <figcaption data-i18n="g.ba.c3">Retro 50s diner · Strip &amp; wax</figcaption>
+                    </figure>
                 </div>
             </div>
         </section>
@@ -333,6 +378,7 @@
             <div class="container">
                 <div class="gallery-filters" role="toolbar" aria-label="Filter gallery" data-i18n-aria-label="g.filter">
                     <button type="button" class="chip" data-filter="all" aria-pressed="true" data-i18n="g.f.all">All</button>
+                    <button type="button" class="chip" data-filter="restaurants" aria-pressed="false" data-i18n="g.f.restaurants">Restaurants &amp; bars</button>
                     <button type="button" class="chip" data-filter="floors" aria-pressed="false" data-i18n="g.f.floors">Floor care</button>
                     <button type="button" class="chip" data-filter="ba" aria-pressed="false" data-i18n="g.f.ba">Before &amp; after</button>
                     <button type="button" class="chip" data-filter="carpet" aria-pressed="false" data-i18n="g.f.carpet">Carpet</button>
@@ -340,6 +386,13 @@
                     <button type="button" class="chip" data-filter="commercial" aria-pressed="false" data-i18n="g.f.commercial">Commercial</button>
                 </div>
                 <ul class="work-grid" id="gallery-grid">
+                    <li data-cat="restaurants floors video commercial" class="tall"><button type="button" class="work-item" data-video="../assets/diner-floor-strip-wax-video.mp4" data-portrait><img src="../assets/video-poster-diner-floor-strip-wax.jpg" alt="Video of SGML stripping and waxing the checkered floor of a retro 50s diner" data-i18n-alt="g.a24" width="720" height="1280" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span><span class="work-cap" data-i18n="g.i24">Retro 50s diner · Strip &amp; wax video</span></button></li>
+                    <li data-cat="restaurants floors commercial" class="tall"><button type="button" class="work-item" data-full="../assets/diner-floor-strip-wax-high-gloss-lowell-ma.jpg"><img src="../assets/diner-floor-strip-wax-high-gloss-lowell-ma.jpg" alt="Retro diner checkered floor with a high-gloss finish after strip and wax" data-i18n-alt="g.a25" width="900" height="1200" loading="lazy" decoding="async"><span class="work-cap" data-i18n="g.i25">Retro 50s diner · High gloss</span></button></li>
+                    <li data-cat="restaurants floors video commercial" class="tall"><button type="button" class="work-item" data-video="../assets/pub-floor-strip-wax-video.mp4" data-portrait><img src="../assets/video-poster-pub-floor-strip-wax.jpg" alt="Video of SGML stripping and refinishing a sports pub floor after closing" data-i18n-alt="g.a26" width="720" height="1280" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span><span class="work-cap" data-i18n="g.i26">Sports pub · Strip &amp; wax video</span></button></li>
+                    <li data-cat="restaurants floors commercial" class="tall"><button type="button" class="work-item" data-full="../assets/pub-bar-floor-strip-wax-massachusetts.jpg"><img src="../assets/pub-bar-floor-strip-wax-massachusetts.jpg" alt="Sports pub bar area floor shining after strip and wax" data-i18n-alt="g.a27" width="900" height="1200" loading="lazy" decoding="async"><span class="work-cap" data-i18n="g.i27">Sports pub · Bar area</span></button></li>
+                    <li data-cat="restaurants floors commercial" class="tall"><button type="button" class="work-item" data-full="../assets/diner-stools-floor-shine-massachusetts.jpg"><img src="../assets/diner-stools-floor-shine-massachusetts.jpg" alt="Diner counter stools on a freshly waxed checkered floor" data-i18n-alt="g.a28" width="900" height="1200" loading="lazy" decoding="async"><span class="work-cap" data-i18n="g.i28">Retro 50s diner · Counter</span></button></li>
+                    <li data-cat="restaurants floors commercial" class="tall"><button type="button" class="work-item" data-full="../assets/pub-floor-finish-application.jpg"><img src="../assets/pub-floor-finish-application.jpg" alt="Fresh coat of floor finish being applied in a sports pub" data-i18n-alt="g.a29" width="900" height="1200" loading="lazy" decoding="async"><span class="work-cap" data-i18n="g.i29">Sports pub · Fresh finish coat</span></button></li>
+                    <li data-cat="restaurants floors commercial" class="tall"><button type="button" class="work-item" data-full="../assets/diner-checkered-floor-shine-close-up.jpg"><img src="../assets/diner-checkered-floor-shine-close-up.jpg" alt="Close-up of a shining checkered diner floor after waxing" data-i18n-alt="g.a30" width="900" height="1200" loading="lazy" decoding="async"><span class="work-cap" data-i18n="g.i30">Retro 50s diner · Close-up</span></button></li>
                     <li data-cat="floors video commercial" class="tall"><button type="button" class="work-item" data-video="../assets/floor-strip-wax-process-video.mp4" data-portrait><img src="../assets/video-poster-floor-strip-wax.jpg" alt="Video of SGML Clean Solutions stripping, waxing and burnishing a commercial floor" data-i18n-alt="g.a10" width="720" height="1280" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span><span class="work-cap" data-i18n="g.i10">Strip &amp; wax · Step by step</span></button></li>
                     <li data-cat="floors ba commercial" class="tall fit"><button type="button" class="work-item" data-full="../assets/before-after-clinic-floor-strip-wax-1.jpg"><img src="../assets/before-after-clinic-floor-strip-wax-1.jpg" alt="Before and after floor stripping and waxing in a medical clinic exam room" data-i18n-alt="g.a11" width="900" height="1125" loading="lazy" decoding="async"><span class="work-cap" data-i18n="g.i11">Before &amp; after · Medical clinic</span></button></li>
                     <li data-cat="carpet ba commercial" class="wide fit"><button type="button" class="work-item" data-full="../assets/before-after-office-carpet-cleaning-1.jpg"><img src="../assets/before-after-office-carpet-cleaning-1.jpg" alt="Before and after office carpet cleaning removing traffic stains" data-i18n-alt="g.a12" width="900" height="900" loading="lazy" decoding="async"><span class="work-cap" data-i18n="g.i12">Before &amp; after · Office carpet</span></button></li>
