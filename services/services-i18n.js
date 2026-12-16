@@ -7,7 +7,7 @@
             "c": {
                 "services": "Services",
                 "quote": "Get a free quote",
-                "call": "Call (954) 245-1566",
+                "call": "Call (978) 259-2353",
                 "included": "What's included",
                 "ideal": "Ideal for",
                 "how": "How it works",
@@ -52,7 +52,7 @@
                 "faq": {
                     "1": {
                         "q": "Is SGML a restaurant cleaning company near me?",
-                        "a": "If your restaurant, bar or hotel is within about 25 miles of Lowell, MA — including Chelmsford, Dracut, Tewksbury, Billerica, Andover, Methuen, Lawrence, and Nashua, Hudson and Salem in New Hampshire — yes. Text us at (954) 245-1566 and we will schedule a free walkthrough."
+                        "a": "If your restaurant, bar or hotel is within about 25 miles of Lowell, MA — including Chelmsford, Dracut, Tewksbury, Billerica, Andover, Methuen, Lawrence, and Nashua, Hudson and Salem in New Hampshire — yes. Text us at (978) 259-2353 and we will schedule a free walkthrough."
                     },
                     "2": {
                         "q": "Can you clean after we close?",
@@ -392,7 +392,7 @@
             "c": {
                 "services": "Servicios",
                 "quote": "Solicita tu cotización gratis",
-                "call": "Llama al (954) 245-1566",
+                "call": "Llama al (978) 259-2353",
                 "included": "Qué incluye",
                 "ideal": "Ideal para",
                 "how": "Cómo funciona",
@@ -437,7 +437,7 @@
                 "faq": {
                     "1": {
                         "q": "¿SGML es una empresa de limpieza de restaurantes cerca de mí?",
-                        "a": "Si tu restaurante, bar u hotel está a unas 25 millas de Lowell, MA (incluidos Chelmsford, Dracut, Tewksbury, Billerica, Andover, Methuen, Lawrence, y Nashua, Hudson y Salem en New Hampshire), sí. Escríbenos al (954) 245-1566 y agendamos una visita gratis."
+                        "a": "Si tu restaurante, bar u hotel está a unas 25 millas de Lowell, MA (incluidos Chelmsford, Dracut, Tewksbury, Billerica, Andover, Methuen, Lawrence, y Nashua, Hudson y Salem en New Hampshire), sí. Escríbenos al (978) 259-2353 y agendamos una visita gratis."
                     },
                     "2": {
                         "q": "¿Pueden limpiar después del cierre?",

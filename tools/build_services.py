@@ -23,7 +23,7 @@ COMMON = {
     'en': {
         'services': 'Services',
         'quote': 'Get a free quote',
-        'call': 'Call (954) 245-1566',
+        'call': 'Call (978) 259-2353',
         'included': "What's included",
         'ideal': 'Ideal for',
         'how': 'How it works',
@@ -42,7 +42,7 @@ COMMON = {
     'es': {
         'services': 'Servicios',
         'quote': 'Solicita tu cotización gratis',
-        'call': 'Llama al (954) 245-1566',
+        'call': 'Llama al (978) 259-2353',
         'included': 'Qué incluye',
         'ideal': 'Ideal para',
         'how': 'Cómo funciona',
@@ -64,8 +64,8 @@ COMMON = {
 SERVICES = [
     {
         'key': 'restaurant', 'form': 'commercial', 'slug': 'restaurant-bar-hotel-cleaning',
-        'img': 'diner-stools-floor-shine-massachusetts.jpg', 'w': 900, 'h': 1200,
-        'img2': 'diner-floor-strip-wax-high-gloss-lowell-ma.jpg', 'w2': 900, 'h2': 1200,
+        'img': 'restaurant-dining-room-black-floor-high-gloss-massachusetts.jpg', 'w': 900, 'h': 1200,
+        'img2': 'restaurant-dining-room-black-floor-high-gloss-massachusetts.jpg', 'w2': 900, 'h2': 1200,
         'serviceType': 'Restaurant, bar and hotel cleaning',
         'videos': [
             {'src': 'diner-floor-strip-wax-video.mp4', 'poster': 'video-poster-diner-floor-strip-wax.jpg',
@@ -93,7 +93,7 @@ SERVICES = [
             'ideal': ['Restaurants and diners', 'Bars, pubs and nightclubs', 'Hotels and motels', 'Cafés and bakeries', 'Banquet halls and event venues'],
             'videoTitle': 'Real restaurant and bar floors we brought back',
             'videoCaps': ['Retro 50s diner — strip & wax after closing', 'Sports pub — floor stripped and refinished overnight'],
-            'faq': [('Is SGML a restaurant cleaning company near me?', 'If your restaurant, bar or hotel is within about 25 miles of Lowell, MA — including Chelmsford, Dracut, Tewksbury, Billerica, Andover, Methuen, Lawrence, and Nashua, Hudson and Salem in New Hampshire — yes. Text us at (954) 245-1566 and we will schedule a free walkthrough.'),
+            'faq': [('Is SGML a restaurant cleaning company near me?', 'If your restaurant, bar or hotel is within about 25 miles of Lowell, MA — including Chelmsford, Dracut, Tewksbury, Billerica, Andover, Methuen, Lawrence, and Nashua, Hudson and Salem in New Hampshire — yes. Text us at (978) 259-2353 and we will schedule a free walkthrough.'),
                     ('Can you clean after we close?', 'Yes. Most restaurants, bars and nightclubs book us overnight or early in the morning, so the work never interrupts service and everything is ready when you open.'),
                     ('How often should a restaurant floor be stripped and waxed?', 'Busy dining rooms and bars usually need a full strip and wax every 3–6 months, with burnishing or a scrub & recoat in between to keep the shine and make daily mopping easier.'),
                     ('Do you clean hotels?', 'Yes. We clean hotel lobbies, hallways, breakfast areas, restrooms and common areas, and we strip, wax and burnish hard floors on a schedule that works around your guests.')],
@@ -116,7 +116,7 @@ SERVICES = [
             'ideal': ['Restaurantes y diners', 'Bares, pubs y discotecas', 'Hoteles y moteles', 'Cafeterías y panaderías', 'Salones de eventos y banquetes'],
             'videoTitle': 'Pisos reales de restaurantes y bares que recuperamos',
             'videoCaps': ['Diner estilo años 50: decapado y encerado después del cierre', 'Pub deportivo: piso decapado y renovado durante la noche'],
-            'faq': [('¿SGML es una empresa de limpieza de restaurantes cerca de mí?', 'Si tu restaurante, bar u hotel está a unas 25 millas de Lowell, MA (incluidos Chelmsford, Dracut, Tewksbury, Billerica, Andover, Methuen, Lawrence, y Nashua, Hudson y Salem en New Hampshire), sí. Escríbenos al (954) 245-1566 y agendamos una visita gratis.'),
+            'faq': [('¿SGML es una empresa de limpieza de restaurantes cerca de mí?', 'Si tu restaurante, bar u hotel está a unas 25 millas de Lowell, MA (incluidos Chelmsford, Dracut, Tewksbury, Billerica, Andover, Methuen, Lawrence, y Nashua, Hudson y Salem en New Hampshire), sí. Escríbenos al (978) 259-2353 y agendamos una visita gratis.'),
                     ('¿Pueden limpiar después del cierre?', 'Sí. La mayoría de restaurantes, bares y discotecas nos agenda de noche o de madrugada, así el trabajo nunca interrumpe el servicio y todo está listo cuando abres.'),
                     ('¿Cada cuánto se debe decapar y encerar el piso de un restaurante?', 'Los comedores y bares concurridos suelen necesitar decapado y encerado completo cada 3 a 6 meses, con abrillantado o fregado con recapa entre visitas para mantener el brillo y facilitar el trapeado diario.'),
                     ('¿Limpian hoteles?', 'Sí. Limpiamos recepciones, pasillos, áreas de desayuno, baños y áreas comunes de hoteles, y decapamos, enceramos y abrillantamos pisos duros en un horario que no moleste a tus huéspedes.')],
@@ -687,7 +687,7 @@ def page(s):
                 <p class="svc-intro" data-i18n="{p}.intro">{esc(d['intro'])}</p>
                 <div class="hero-actions">
                     <a href="{quote}" class="cta-button" data-i18n="sp.c.quote" data-lang-link>{esc(c['quote'])}</a>
-                    <a href="tel:+19542451566" class="cta-button cta-secondary" data-i18n="sp.c.call">{esc(c['call'])}</a>
+                    <a href="tel:+19782592353" class="cta-button cta-secondary" data-i18n="sp.c.call">{esc(c['call'])}</a>
                 </div>
                 </div>
                 <div class="svc-banner">
@@ -758,11 +758,11 @@ def page(s):
     <!-- Floating contact button: opens "Call us" / "Text us" -->
     <div class="contact-fab">
         <div class="fab-menu" id="fab-menu" hidden>
-            <a href="tel:+19542451566" class="fab-option">
+            <a href="tel:+19782592353" class="fab-option">
                 <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
                 <span data-i18n="contact.call">Call us</span>
             </a>
-            <a href="sms:+19542451566" class="fab-option">
+            <a href="sms:+19782592353" class="fab-option">
                 <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 1-2zm3 6.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm5 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm5 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg>
                 <span data-i18n="contact.sms">Text us</span>
             </a>
@@ -775,7 +775,7 @@ def page(s):
     <footer>
         <div class="container">
             <div class="footer-bottom">
-                <p>&copy; <span id="current-year">2026</span> SGML Clean Solutions · 86 Agawam St, Lowell, MA · <a href="tel:+19542451566">+1 (954) 245-1566</a> · <a href="mailto:info@sgmlcleansolutions.com">info@sgmlcleansolutions.com</a> · <a href="../../privacy.html" data-i18n="footer.privacy" data-lang-link>Privacy Policy</a></p>
+                <p>&copy; <span id="current-year">2026</span> SGML Clean Solutions · 86 Agawam St, Lowell, MA · <a href="tel:+19782592353">+1 (978) 259-2353</a> · <a href="mailto:info@sgmlcleansolutions.com">info@sgmlcleansolutions.com</a> · <a href="../../privacy.html" data-i18n="footer.privacy" data-lang-link>Privacy Policy</a></p>
             </div>
         </div>
     </footer>
