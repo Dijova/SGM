@@ -14,7 +14,7 @@ DirectoryIndex index.html
 ErrorDocument 404 /404.html
 
 # Never serve repository or backend files.
-RedirectMatch 404 ^/(\.git|backend)(/|$)
+RedirectMatch 404 ^/(\.git|\.github|\.hostinger|backend|tools)(/|$)
 <FilesMatch "^(README\.md|\.gitattributes)$">
     Require all denied
 </FilesMatch>

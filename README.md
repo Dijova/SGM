@@ -47,6 +47,10 @@ python3 -m http.server 8000
 
 ## Deploying to Hostinger
 
+The site auto-deploys: Hostinger (hPanel > Git) is connected to this repo's
+`main` branch, so every push to `main` goes live in a minute or two. The
+manual options below are only a fallback.
+
 Hostinger needs `index.html` **directly inside `public_html`**. GitHub's
 "Download ZIP" wraps everything in an `SGM-main/` folder, so Hostinger cannot
 find the site. Either:

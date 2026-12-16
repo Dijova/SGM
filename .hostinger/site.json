@@ -1,0 +1,5 @@
+{
+  "domain": "sgmlcleansolutions.com",
+  "type": "static",
+  "deploy": "GitHub auto-deploy from Dijova/SGM main (hPanel > Git)"
+}
