@@ -4,7 +4,8 @@ Static website for **SGML Clean Solutions** (cleaning, floor care and snow remov
 
 - **Language:** English by default, with a Spanish translation from the language
   selector (remembered per visitor). Each language has its own URL
-  (`?lang=es`) with `hreflang` tags so search engines can index both. All texts live
+  (`?lang=es`), translated in the browser. Only the English URLs are in the sitemap and
+  canonical; there are no `hreflang` tags, because `?lang=es` serves the same HTML. All texts live
   in `translations.js`.
 - **Quote form:** replaces the old embedded Google Form. Validated in the browser and
   sent to a Google Apps Script backend that stores requests in a private Google Sheet

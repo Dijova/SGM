@@ -9,6 +9,10 @@ DirectoryIndex index.html
     # Old cleaning-tips pages now live as the project gallery.
     RewriteRule ^cleaning-tips-massachusetts/?$ /gallery/ [L,R=301]
     RewriteRule ^cleaning-services-massachusetts(/.*)?$ /gallery/ [L,R=301]
+    # One URL per page: /index.html -> clean URL; /services/ has no page of its own.
+    RewriteCond %{THE_REQUEST} \s/+((?:[^\s?]*/)?)index\.html[\s?]
+    RewriteRule ^ /%1 [L,R=301]
+    RewriteRule ^services/?$ /#services [L,R=301,NE]
 </IfModule>
 
 ErrorDocument 404 /404.html

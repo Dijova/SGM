@@ -621,9 +621,6 @@ def page(s):
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#343434">
     <link rel="canonical" href="{url}">
-    <link rel="alternate" hreflang="en" href="{url}">
-    <link rel="alternate" hreflang="es" href="{url}?lang=es">
-    <link rel="alternate" hreflang="x-default" href="{url}">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="SGML Clean Solutions">
     <meta property="og:url" content="{url}">
