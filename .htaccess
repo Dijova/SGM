@@ -12,6 +12,10 @@ DirectoryIndex index.html
     # Old cleaning-tips pages now live as the project gallery.
     RewriteRule ^cleaning-tips-massachusetts/?$ /gallery/ [L,R=301]
     RewriteRule ^cleaning-services-massachusetts(/.*)?$ /gallery/ [L,R=301]
+    # Old quote links (/?service=snow...) were indexed as copies of the home page:
+    # send them to the form with the service preselected (/#quote-snow).
+    RewriteCond %{QUERY_STRING} (?:^|&)service=(office|commercial|junk|snow|condos|residential|floors)
+    RewriteRule ^$ /#quote-%1 [L,R=301,NE,QSD]
     # One URL per page: /index.html -> clean URL; /services/ has no page of its own.
     RewriteCond %{THE_REQUEST} \s/+((?:[^\s?]*/)?)index\.html[\s?]
     RewriteRule ^ /%1 [L,R=301]

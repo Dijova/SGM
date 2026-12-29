@@ -48,21 +48,14 @@
     }
 
     function updateUrlState(lang) {
-        // Keep the address bar, canonical and internal links in sync so that
-        // the Spanish version has its own shareable, indexable URL (?lang=es).
+        // Keep the address bar and internal links in sync so the Spanish
+        // version can be shared as ?lang=es.
         try {
             const next = withLang(window.location.href, lang);
             if (next !== window.location.href) window.history.replaceState(null, '', next);
         } catch (e) { /* file:// or sandboxed context */ }
 
-        const canonical = document.querySelector('link[rel="canonical"]');
-        if (canonical) {
-            if (!canonical.dataset.base) canonical.dataset.base = canonical.getAttribute('href');
-            const base = new URL(canonical.dataset.base);
-            if (lang === DEFAULT) base.searchParams.delete('lang');
-            else base.searchParams.set('lang', lang);
-            canonical.setAttribute('href', base.href);
-        }
+        // The canonical stays on the English URL: ?lang=es is the same page translated in the browser.
 
         const ogLocale = document.querySelector('meta[property="og:locale"]');
         if (ogLocale) ogLocale.setAttribute('content', LOCALES[lang] || LOCALES[DEFAULT]);

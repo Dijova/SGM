@@ -47,10 +47,20 @@ document.addEventListener('DOMContentLoaded', function () {
     const LINK_OR_HTML_REGEX = /(https?:\/\/|www\.|<[^>]*>|\[url|href\s*=)/i;
     const ALLOWED_SERVICES = ['office', 'commercial', 'junk', 'snow', 'condos', 'residential', 'floors'];
 
-    // Service pages link to ?service=<value>#quote: preselect that service.
+    // Service pages link to /#quote-<value>: preselect that service and scroll to the form.
+    // (A hash, not ?service=, so search engines don't index a copy of the home page per service.)
     const serviceSelect = document.getElementById('qf-service');
-    const requestedService = new URLSearchParams(window.location.search).get('service');
-    if (serviceSelect && ALLOWED_SERVICES.includes(requestedService)) serviceSelect.value = requestedService;
+    function preselectFromHash() {
+        const m = /^#quote-([a-z]+)$/.exec(window.location.hash);
+        const requested = m ? m[1] : new URLSearchParams(window.location.search).get('service');
+        if (serviceSelect && ALLOWED_SERVICES.includes(requested)) serviceSelect.value = requested;
+        if (m) {
+            const quote = document.getElementById('quote');
+            if (quote) quote.scrollIntoView();
+        }
+    }
+    preselectFromHash();
+    window.addEventListener('hashchange', preselectFromHash);
 
     function getFieldError(field) {
         const value = field.type === 'checkbox' ? field.checked : field.value.trim();

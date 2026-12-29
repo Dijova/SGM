@@ -563,7 +563,7 @@ def schema(s):
 def page(s):
     k, d, c = s['key'], s['en'], COMMON['en']
     url = f'{SITE}/services/{s["slug"]}/'
-    quote = f'../../?service={s.get("form", k)}#quote'
+    quote = f'../../#quote-{s.get("form", k)}'
     p = f'sp.{k}'
 
     inc = '\n'.join(f'                        <li data-i18n="{p}.inc.{i + 1}">{esc(v)}</li>' for i, v in enumerate(d['inc']))
@@ -641,8 +641,8 @@ def page(s):
     <script src="../../analytics.js?v=20261216" defer></script>
     <script src="../../config.js?v=20261216" defer></script>
     <script src="../../translations.js?v=20261216" defer></script>
-    <script src="../services-i18n.js?v=20261216" defer></script>
-    <script src="../../i18n.js?v=20261216" defer></script>
+    <script src="../services-i18n.js?v=20261229" defer></script>
+    <script src="../../i18n.js?v=20261229" defer></script>
     <script src="../../menu.js?v=20261216" defer></script>
     <script src="../../holiday.js?v=20261216" defer></script>
 </head>
